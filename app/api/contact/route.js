@@ -16,7 +16,7 @@ export async function POST(req) {
 
     const data = await resend.emails.send({
       from: "Portfolio Contact <onboarding@resend.dev>", // Resend's free tier testing email
-      to: ["akashgupta6181@gmail.com"], // Must be your verified Resend email
+      to: ["akashgupta16652@gmail.com"], // Must match your Resend account email on free tier
       subject: `New Portfolio Message from ${name}`,
       html: `
         <div style="font-family: sans-serif; line-height: 1.6; color: #333;">
